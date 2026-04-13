@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="hr" data-theme="aurora">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CareerGPS | Otkrij smjer koji ti pristaje</title>
+    <meta
+      name="description"
+      content="CareerGPS je interaktivni upitnik na hrvatskom jeziku koji prepoznaje dominantne inteligencije i predlaže zanimanja."
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <nav class="topbar">
+          <div class="brand">
+            <span class="brand-mark">CG</span>
+            <div>
+              <p class="brand-name">CareerGPS</p>
+              <p class="brand-subtitle" data-i18n="brandSubtitle">Pametniji put prema zanimanju</p>
+            </div>
+          </div>
+          <div class="topbar-actions">
+            <div class="language-switcher" aria-label="Odabir jezika">
+              <button class="control-pill is-active" type="button" data-lang="hr">HR</button>
+              <button class="control-pill" type="button" data-lang="en">EN</button>
+              <button class="control-pill" type="button" data-lang="es">ES</button>
+              <button class="control-pill" type="button" data-lang="it">IT</button>
+              <button class="control-pill" type="button" data-lang="fr">FR</button>
+              <button class="control-pill" type="button" data-lang="ru">RU</button>
+            </div>
+            <button id="theme-toggle" class="button button-secondary" type="button" data-i18n="themeButton">
+              Promijeni temu
+            </button>
+            <a class="ghost-link" href="#upitnik" data-i18n="startAssessment">Započni procjenu</a>
+          </div>
+        </nav>
+
+        <section class="hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow" data-i18n="eyebrow">Digitalni kompas za izbor budućnosti</p>
+            <h1 data-i18n="heroTitle">Prepoznaj svoje jake strane i pretvori ih u smjer karijere.</h1>
+            <p class="hero-text" data-i18n="heroText">
+              CareerGPS koristi jednostavan upitnik temeljen na višestrukim inteligencijama kako bi ti
+              pokazao koje se sposobnosti kod tebe najviše ističu i koja zanimanja vrijedi istražiti.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#upitnik" data-i18n="takeQuiz">Riješi upitnik</a>
+              <a class="button button-secondary" href="#rezultat" data-i18n="viewResult">Pogledaj rezultat</a>
+            </div>
+            <ul class="hero-points">
+              <li data-i18n="heroPoint1">8 kratkih pitanja</li>
+              <li data-i18n="heroPoint2">trenutačna analiza na poslužitelju</li>
+              <li data-i18n="heroPoint3">preporuke zanimanja na književnom hrvatskom</li>
+            </ul>
+          </div>
+
+          <aside class="insight-card">
+            <p class="insight-label" data-i18n="insightLabel">Što ćeš dobiti?</p>
+            <div class="insight-value" data-i18n="insightValue">Top 3 inteligencije</div>
+            <p class="insight-text" data-i18n="insightText">
+              Rezultat povezuje tvoje sklonosti s konkretnim područjima rada, tako da lakše procijeniš
+              koji obrazovni i profesionalni put ima smisla za tebe.
+            </p>
+            <div class="orb orb-one"></div>
+            <div class="orb orb-two"></div>
+          </aside>
+        </section>
+      </header>
+
+      <main>
+        <section class="section intro-section">
+          <div class="section-heading">
+            <p class="section-kicker" data-i18n="howItWorks">Kako radi</p>
+            <h2 data-i18n="introTitle">Jednostavno, jasno i usmjereno na tvoje sposobnosti</h2>
+          </div>
+          <div class="intro-cards">
+            <article class="mini-card">
+              <span>01</span>
+              <h3 data-i18n="introCard1Title">Odgovori iskreno</h3>
+              <p data-i18n="introCard1Text">Za svaku tvrdnju označi odnosi li se ona na tebe ili ne.</p>
+            </article>
+            <article class="mini-card">
+              <span>02</span>
+              <h3 data-i18n="introCard2Title">Analiza odgovora</h3>
+              <p data-i18n="introCard2Text">Backend procjenjuje koje su inteligencije najviše istaknute u tvojem profilu.</p>
+            </article>
+            <article class="mini-card">
+              <span>03</span>
+              <h3 data-i18n="introCard3Title">Preporuka smjera</h3>
+              <p data-i18n="introCard3Text">Dobivaš objašnjenje i zanimanja koja se prirodno naslanjaju na tvoje talente.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section quiz-section" id="upitnik">
+          <div class="section-heading">
+            <p class="section-kicker" data-i18n="quizLabel">Upitnik</p>
+            <h2 data-i18n="quizTitle">Odaberi odgovore i saznaj što te najviše opisuje</h2>
+          </div>
+
+          <form id="quiz-form" class="quiz-form">
+            <div id="question-list" class="question-list"></div>
+            <div class="form-footer">
+              <p id="form-message" class="form-message" aria-live="polite"></p>
+              <button class="button button-primary" type="submit" data-i18n="analyzeAnswers">Analiziraj moje odgovore</button>
+            </div>
+          </form>
+        </section>
+
+        <section class="section result-section" id="rezultat">
+          <div class="section-heading">
+            <p class="section-kicker" data-i18n="resultLabel">Rezultat</p>
+            <h2 data-i18n="resultTitle">Tvoj osobni sažetak sposobnosti</h2>
+          </div>
+
+          <div id="result-card" class="result-card is-empty">
+            <p class="placeholder-title" data-i18n="placeholderTitle">Rezultat će se pojaviti ovdje.</p>
+            <p class="placeholder-text" data-i18n="placeholderText">
+              Nakon što ispuniš upitnik, CareerGPS će izdvojiti najizraženije inteligencije i predložiti
+              zanimanja koja vrijedi istražiti.
+            </p>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="/app.js"></script>
+  </body>
+  </html>

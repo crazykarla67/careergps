@@ -1,0 +1,16 @@
+{
+  "name": "careergps",
+  "version": "1.0.0",
+  "description": "CareerGPS - fullstack kviz za prepoznavanje dominantnih inteligencija i preporuku zanimanja.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "career",
+    "quiz",
+    "croatian",
+    "fullstack"
+  ],
+  "license": "MIT"
+}
